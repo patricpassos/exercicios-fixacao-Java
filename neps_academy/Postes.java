@@ -24,6 +24,7 @@ class GerenciadorPostes {
 		}
 	}
 	
+	@Override
 	public String toString() {
 		analisarPostes();
 		return String.format("%d %d", substituidos, consertados);
