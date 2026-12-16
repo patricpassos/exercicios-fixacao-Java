@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
-public class CriarEImprimirArrayList {
+public class CriarEImprimirArrayList_01 {
 
 	public static void main(String[] args) {
 
@@ -48,8 +48,7 @@ public class CriarEImprimirArrayList {
 		List<String> copiaListaD = new ArrayList<>(lista);
 		copiaListaD.replaceAll(String::toLowerCase);
 
-		List<String> cores = copiaListaD.stream()
-				.map(nome -> nome.substring(0, 1).toUpperCase() + nome.substring(1).toLowerCase()).toList();
+		List<String> cores = copiaListaD.stream().map(nome -> nome.substring(0, 1).toUpperCase() + nome.substring(1).toLowerCase()).toList();
 		System.out.println("\nCORES FORMATADOS");
 		System.out.println(cores);
 

@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.ListIterator;
 import java.util.stream.IntStream;
 
-public class InterarSobreElementos {
+public class InterarSobreElementos_02 {
 
 	public static void main(String[] args) {
 
